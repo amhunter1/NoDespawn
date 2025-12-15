@@ -1,0 +1,52 @@
+# NoDespawn Plugin Configuration
+# This plugin prevents configured items and mobs from despawning
+
+# Global plugin settings
+settings:
+  # Enable or disable the plugin globally
+  enabled: true
+  
+  # List of worlds where NoDespawn is active
+  # Leave empty to enable in all worlds
+  enabled-worlds:
+    - "world"
+    - "world_nether"
+    - "world_the_end"
+  
+  # Debug mode - shows more detailed logs
+  debug: false
+
+# Items that will never despawn
+# Use Minecraft material names (e.g., DIAMOND, IRON_SWORD, NETHERITE_INGOT)
+protected-items:
+  - DIAMOND
+  - EMERALD
+  - NETHERITE_INGOT
+  - NETHERITE_SCRAP
+  - IRON_SWORD
+  - DIAMOND_SWORD
+  - NETHERITE_SWORD
+  - ENCHANTED_GOLDEN_APPLE
+  - TOTEM_OF_UNDYING
+  - ELYTRA
+  - SHULKER_SHELL
+
+# Mobs that will never despawn
+# Use Minecraft entity type names (e.g., ZOMBIE, CREEPER, VILLAGER)
+protected-mobs:
+  - VILLAGER
+  - IRON_GOLEM
+  - SNOW_GOLEM
+  - CAT
+  - DOG
+  - HORSE
+  - DONKEY
+  - MULE
+  - LLAMA
+  - PARROT
+  - TURTLE
+  - BEE
+  - AXOLOTL
+  - FROG
+  - TADPOLE
+  - WARDEN

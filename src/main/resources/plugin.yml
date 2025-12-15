@@ -1,0 +1,20 @@
+name: NoDespawn
+version: '${project.version}'
+main: com.melut.nodespawn.NoDespawnPlugin
+api-version: '1.21'
+author: melut
+description: A Minecraft plugin that prevents configured items and mobs from despawning
+website: https://github.com/amhunter1/NoDespawn
+
+commands:
+  nodespawn:
+    description: NoDespawn plugin commands
+    usage: /nodespawn <reload|info|help>
+    aliases: [nd]
+    permission: nodespawn.admin
+    tab-complete: com.melut.nodespawn.commands.NoDespawnCommand
+
+permissions:
+  nodespawn.admin:
+    description: Allow access to NoDespawn admin commands
+    default: op
